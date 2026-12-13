@@ -2,7 +2,7 @@
 
 A single, curated, opinionated list of marketing tools and resources, built by merging [awesome-marketing](https://github.com/marketingtoolslist/awesome-marketing) with 20 other awesome-lists and cleaning the result: dead and renamed tools fixed, duplicates merged, and **AI search (GEO/AEO), open-source, privacy-first, and indie/creator tools** added.
 
-**921 tools** across **25 categories** · 861 unique links · last built 2026-11-08
+**922 tools** across **25 categories** · 862 unique links · last built 2026-12-13
 
 **Legend:** 🆓 Free · 🔓 Freemium / free tier · 💲 Paid · 🧩 Open source (self-hostable)
 
@@ -69,7 +69,7 @@ A single, curated, opinionated list of marketing tools and resources, built by m
   - [Design, Templates & Inspiration](#design-templates--inspiration)
   - [Deliverability & List Hygiene](#deliverability--list-hygiene)
   - [Learning](#learning)
-- [Marketing Automation & CRM](#marketing-automation--crm) (44)
+- [Marketing Automation & CRM](#marketing-automation--crm) (45)
   - [Marketing Automation Platforms](#marketing-automation-platforms)
   - [CRM](#crm)
   - [Integration & Workflow Automation](#integration--workflow-automation)
@@ -644,6 +644,7 @@ A single, curated, opinionated list of marketing tools and resources, built by m
 - 💲 [Zoho Marketing Automation](https://www.zoho.com/marketingautomation/) - Affordable automation in the Zoho suite.
 - 💲 [Keap](https://keap.com) - CRM and automation for small businesses (formerly Infusionsoft).
 - 🔓 [Brevo](https://www.brevo.com) - Email, SMS, WhatsApp, and CRM in one.
+- 🔓 [Lead Scorer](https://lead-scorer.com/mcp-server) - B2B marketing and sales workspace with market monitoring, LinkedIn scheduling after approval, prospect scoring, and opportunities over OAuth MCP.
 - 🧩 [Mautic](https://www.mautic.org) - Open-source marketing automation platform.
 - 🧩 [Dittofeed](https://www.dittofeed.com) - Open-source customer-engagement platform.
 - 🧩 [Listmonk](https://listmonk.app) - Lightweight self-hosted campaign manager.
