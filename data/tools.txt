@@ -431,6 +431,7 @@ Eloqua | https://www.oracle.com/cx/marketing/automation/ | P | Oracle's enterpri
 Zoho Marketing Automation | https://www.zoho.com/marketingautomation/ | P | Affordable automation in the Zoho suite.
 Keap | https://keap.com | P | CRM and automation for small businesses (formerly Infusionsoft).
 Brevo | https://www.brevo.com | M | Email, SMS, WhatsApp, and CRM in one.
+Lead Scorer | https://lead-scorer.com/mcp-server | M | B2B marketing and sales workspace with market monitoring, LinkedIn scheduling after approval, prospect scoring, and opportunities over OAuth MCP.
 Mautic | https://www.mautic.org | O | Open-source marketing automation platform.
 Dittofeed | https://www.dittofeed.com | O | Open-source customer-engagement platform.
 Listmonk | https://listmonk.app | O | Lightweight self-hosted campaign manager.
