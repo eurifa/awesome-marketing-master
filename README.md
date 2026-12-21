@@ -2,7 +2,7 @@
 
 A single, curated, opinionated list of marketing tools and resources, built by merging [awesome-marketing](https://github.com/marketingtoolslist/awesome-marketing) with 20 other awesome-lists and cleaning the result: dead and renamed tools fixed, duplicates merged, and **AI search (GEO/AEO), open-source, privacy-first, and indie/creator tools** added.
 
-**921 tools** across **25 categories** · 861 unique links · last built 2026-11-08
+**922 tools** across **25 categories** · 862 unique links · last built 2026-12-21
 
 **Legend:** 🆓 Free · 🔓 Freemium / free tier · 💲 Paid · 🧩 Open source (self-hostable)
 
@@ -89,7 +89,7 @@ A single, curated, opinionated list of marketing tools and resources, built by m
   - [Affiliate Networks & Software](#affiliate-networks--software)
   - [Referral & Loyalty](#referral--loyalty)
   - [Co-Marketing & Partner Discovery](#co-marketing--partner-discovery)
-- [Influencer & Creator Marketing](#influencer--creator-marketing) (15)
+- [Influencer & Creator Marketing](#influencer--creator-marketing) (16)
 - [Analytics, Attribution & Reporting](#analytics-attribution--reporting) (75)
   - [Web Analytics](#web-analytics)
   - [Product Analytics](#product-analytics)
@@ -842,6 +842,7 @@ A single, curated, opinionated list of marketing tools and resources, built by m
 ## Influencer & Creator Marketing
 
 - 💲 [Aspire](https://www.aspire.io) - Influencer and creator marketing platform (formerly AspireIQ).
+- 🆓 [B2B Influencers](https://b2binfluencer.marketing/) - Find B2B newsletters, podcasts and creators by topic and check past sponsor mentions.
 - 💲 [Upfluence](https://www.upfluence.com) - Influencer search and management.
 - 💲 [GRIN](https://grin.co) - Creator management for ecommerce.
 - 💲 [CreatorIQ](https://www.creatoriq.com) - Enterprise influencer marketing.
