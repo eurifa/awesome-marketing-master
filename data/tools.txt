@@ -598,6 +598,7 @@ Yotpo | https://www.yotpo.com | M | Reviews, loyalty, and referrals.
 
 ## Influencer & Creator Marketing
 Aspire | https://www.aspire.io | P | Influencer and creator marketing platform (formerly AspireIQ).
+B2B Influencers | https://b2binfluencer.marketing/ | F | Find B2B newsletters, podcasts and creators by topic and check past sponsor mentions.
 Upfluence | https://www.upfluence.com | P | Influencer search and management.
 GRIN | https://grin.co | P | Creator management for ecommerce.
 CreatorIQ | https://www.creatoriq.com | P | Enterprise influencer marketing.
