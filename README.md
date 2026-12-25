@@ -2,7 +2,7 @@
 
 A single, curated, opinionated list of marketing tools and resources, built by merging [awesome-marketing](https://github.com/marketingtoolslist/awesome-marketing) with 20 other awesome-lists and cleaning the result: dead and renamed tools fixed, duplicates merged, and **AI search (GEO/AEO), open-source, privacy-first, and indie/creator tools** added.
 
-**921 tools** across **25 categories** · 861 unique links · last built 2026-11-08
+**922 tools** across **25 categories** · 862 unique links · last built 2026-12-25
 
 **Legend:** 🆓 Free · 🔓 Freemium / free tier · 💲 Paid · 🧩 Open source (self-hostable)
 
@@ -74,7 +74,7 @@ A single, curated, opinionated list of marketing tools and resources, built by m
   - [CRM](#crm)
   - [Integration & Workflow Automation](#integration--workflow-automation)
   - [Chat, Support & Engagement](#chat-support--engagement)
-- [Lead Generation, Prospecting & Outbound](#lead-generation-prospecting--outbound) (46)
+- [Lead Generation, Prospecting & Outbound](#lead-generation-prospecting--outbound) (47)
   - [Data & Enrichment](#data--enrichment)
   - [Cold Email & Sequencing](#cold-email--sequencing)
   - [Lead Capture](#lead-capture)
@@ -713,6 +713,7 @@ A single, curated, opinionated list of marketing tools and resources, built by m
 - 💲 [Common Room](https://www.commonroom.io) - Community and signal-based prospecting.
 - 🔓 [RB2B](https://www.rb2b.com) - Identify anonymous US website visitors.
 - 💲 [Koala](https://getkoala.com) - Intent signals for B2B sites.
+- 🔓 [Leadsets](https://www.leadsets.ai) - B2B contact data API and remote MCP server for AI agents.
 
 ### Cold Email & Sequencing
 

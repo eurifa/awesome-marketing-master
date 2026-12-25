@@ -492,6 +492,7 @@ Crunchbase | https://www.crunchbase.com | M | Company and funding lead lists.
 Common Room | https://www.commonroom.io | P | Community and signal-based prospecting.
 RB2B | https://www.rb2b.com | M | Identify anonymous US website visitors.
 Koala | https://getkoala.com | P | Intent signals for B2B sites.
+Leadsets | https://www.leadsets.ai | M | B2B contact data API and remote MCP server for AI agents.
 ### Cold Email & Sequencing
 Instantly | https://instantly.ai | P | High-volume cold email with warm-up.
 Smartlead | https://www.smartlead.ai | P | Cold email at scale with inbox rotation.
