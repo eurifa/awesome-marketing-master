@@ -496,6 +496,7 @@ Koala | https://getkoala.com | P | Intent signals for B2B sites.
 Instantly | https://instantly.ai | P | High-volume cold email with warm-up.
 Smartlead | https://www.smartlead.ai | P | Cold email at scale with inbox rotation.
 Lemlist | https://www.lemlist.com | P | Personalized multichannel outreach.
+LinkedCamp | https://www.linkedcamp.com | P | LinkedIn and email sequences for agencies, with an MCP server for AI assistants.
 Woodpecker | https://woodpecker.co | P | Cold email with follow-ups and deliverability tools.
 Reply.io | https://reply.io | P | Multichannel sales engagement.
 Outreach | https://www.outreach.io | P | Enterprise sales engagement.

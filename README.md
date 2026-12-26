@@ -2,7 +2,7 @@
 
 A single, curated, opinionated list of marketing tools and resources, built by merging [awesome-marketing](https://github.com/marketingtoolslist/awesome-marketing) with 20 other awesome-lists and cleaning the result: dead and renamed tools fixed, duplicates merged, and **AI search (GEO/AEO), open-source, privacy-first, and indie/creator tools** added.
 
-**921 tools** across **25 categories** · 861 unique links · last built 2026-11-08
+**922 tools** across **25 categories** · 862 unique links · last built 2026-12-26
 
 **Legend:** 🆓 Free · 🔓 Freemium / free tier · 💲 Paid · 🧩 Open source (self-hostable)
 
@@ -74,7 +74,7 @@ A single, curated, opinionated list of marketing tools and resources, built by m
   - [CRM](#crm)
   - [Integration & Workflow Automation](#integration--workflow-automation)
   - [Chat, Support & Engagement](#chat-support--engagement)
-- [Lead Generation, Prospecting & Outbound](#lead-generation-prospecting--outbound) (46)
+- [Lead Generation, Prospecting & Outbound](#lead-generation-prospecting--outbound) (47)
   - [Data & Enrichment](#data--enrichment)
   - [Cold Email & Sequencing](#cold-email--sequencing)
   - [Lead Capture](#lead-capture)
@@ -719,6 +719,7 @@ A single, curated, opinionated list of marketing tools and resources, built by m
 - 💲 [Instantly](https://instantly.ai) - High-volume cold email with warm-up.
 - 💲 [Smartlead](https://www.smartlead.ai) - Cold email at scale with inbox rotation.
 - 💲 [Lemlist](https://www.lemlist.com) - Personalized multichannel outreach.
+- 💲 [LinkedCamp](https://www.linkedcamp.com) - LinkedIn and email sequences for agencies, with an MCP server for AI assistants.
 - 💲 [Woodpecker](https://woodpecker.co) - Cold email with follow-ups and deliverability tools.
 - 💲 [Reply.io](https://reply.io) - Multichannel sales engagement.
 - 💲 [Outreach](https://www.outreach.io) - Enterprise sales engagement.
