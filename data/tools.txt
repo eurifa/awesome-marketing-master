@@ -312,6 +312,7 @@ Later | https://later.com | M | Visual planner strong for Instagram and TikTok.
 Agorapulse | https://www.agorapulse.com | P | Social inbox, scheduling, and reporting.
 SocialBee | https://socialbee.com | P | Category-based evergreen scheduling.
 Metricool | https://metricool.com | M | Scheduling, analytics, and ads reporting in one.
+Sofia | https://www.sofia-post.com/en/integrations/whatsapp | M | Turn a photo sent via WhatsApp into a caption and schedule the approved post.
 Publer | https://publer.com | M | Affordable multi-platform scheduling.
 Postiz | https://postiz.com | O | Open-source social scheduling (self-host or cloud).
 Mixpost | https://mixpost.app | O | Self-hosted social media management.

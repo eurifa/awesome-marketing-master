@@ -2,7 +2,7 @@
 
 A single, curated, opinionated list of marketing tools and resources, built by merging [awesome-marketing](https://github.com/marketingtoolslist/awesome-marketing) with 20 other awesome-lists and cleaning the result: dead and renamed tools fixed, duplicates merged, and **AI search (GEO/AEO), open-source, privacy-first, and indie/creator tools** added.
 
-**921 tools** across **25 categories** · 861 unique links · last built 2026-11-08
+**922 tools** across **25 categories** · 862 unique links · last built 2026-12-27
 
 **Legend:** 🆓 Free · 🔓 Freemium / free tier · 💲 Paid · 🧩 Open source (self-hostable)
 
@@ -57,7 +57,7 @@ A single, curated, opinionated list of marketing tools and resources, built by m
   - [Design & Creative](#design--creative)
   - [Video, Audio & Podcasts](#video-audio--podcasts)
   - [Content Distribution & Syndication](#content-distribution--syndication)
-- [Social Media Marketing](#social-media-marketing) (36)
+- [Social Media Marketing](#social-media-marketing) (37)
   - [Scheduling & Management](#scheduling--management)
   - [Listening & Monitoring](#listening--monitoring)
   - [Short-form & Community Platforms](#short-form--community-platforms)
@@ -505,6 +505,7 @@ A single, curated, opinionated list of marketing tools and resources, built by m
 - 💲 [Agorapulse](https://www.agorapulse.com) - Social inbox, scheduling, and reporting.
 - 💲 [SocialBee](https://socialbee.com) - Category-based evergreen scheduling.
 - 🔓 [Metricool](https://metricool.com) - Scheduling, analytics, and ads reporting in one.
+- 🔓 [Sofia](https://www.sofia-post.com/en/integrations/whatsapp) - Turn a photo sent via WhatsApp into a caption and schedule the approved post.
 - 🔓 [Publer](https://publer.com) - Affordable multi-platform scheduling.
 - 🧩 [Postiz](https://postiz.com) - Open-source social scheduling (self-host or cloud).
 - 🧩 [Mixpost](https://mixpost.app) - Self-hosted social media management.
