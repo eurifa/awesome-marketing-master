@@ -541,6 +541,7 @@ Google Merchant Center | https://merchants.google.com | F | Product feeds for Sh
 ### Ad Management & Optimization
 Optmyzr | https://www.optmyzr.com | P | PPC optimization and scripts.
 Adalysis | https://adalysis.com | P | PPC testing and audits.
+QueryLatch | https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester?src=github&t=report | M | Compare potential Google Ads negative keyword exclusions against example or pasted search terms.
 WordStream | https://www.wordstream.com | P | PPC management and the 20-Minute Work Week.
 Madgicx | https://madgicx.com | P | Meta ads optimization with AI.
 Bïrch | https://bir.ch | P | Meta/Google/TikTok automation rules (formerly Revealbot).

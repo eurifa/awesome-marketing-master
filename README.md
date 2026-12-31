@@ -2,7 +2,7 @@
 
 A single, curated, opinionated list of marketing tools and resources, built by merging [awesome-marketing](https://github.com/marketingtoolslist/awesome-marketing) with 20 other awesome-lists and cleaning the result: dead and renamed tools fixed, duplicates merged, and **AI search (GEO/AEO), open-source, privacy-first, and indie/creator tools** added.
 
-**921 tools** across **25 categories** · 861 unique links · last built 2026-11-08
+**922 tools** across **25 categories** · 862 unique links · last built 2026-12-31
 
 **Legend:** 🆓 Free · 🔓 Freemium / free tier · 💲 Paid · 🧩 Open source (self-hostable)
 
@@ -79,7 +79,7 @@ A single, curated, opinionated list of marketing tools and resources, built by m
   - [Cold Email & Sequencing](#cold-email--sequencing)
   - [Lead Capture](#lead-capture)
   - [Lead Magnets & Calculators](#lead-magnets--calculators)
-- [Paid Advertising & Media Buying](#paid-advertising--media-buying) (40)
+- [Paid Advertising & Media Buying](#paid-advertising--media-buying) (41)
   - [Ad Platforms](#ad-platforms)
   - [Ad Management & Optimization](#ad-management--optimization)
   - [Creative & Ad Intelligence](#creative--ad-intelligence)
@@ -772,6 +772,7 @@ A single, curated, opinionated list of marketing tools and resources, built by m
 
 - 💲 [Optmyzr](https://www.optmyzr.com) - PPC optimization and scripts.
 - 💲 [Adalysis](https://adalysis.com) - PPC testing and audits.
+- 🔓 [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester?src=github&t=report) - Compare potential Google Ads negative keyword exclusions against example or pasted search terms.
 - 💲 [WordStream](https://www.wordstream.com) - PPC management and the 20-Minute Work Week.
 - 💲 [Madgicx](https://madgicx.com) - Meta ads optimization with AI.
 - 💲 [Bïrch](https://bir.ch) - Meta/Google/TikTok automation rules (formerly Revealbot).
