@@ -471,6 +471,7 @@ Help Scout | https://www.helpscout.com | P | Customer support inbox and help cen
 Chatwoot | https://www.chatwoot.com | O | Open-source customer engagement suite.
 Typebot | https://typebot.io | O | Open-source conversational forms and chatbots.
 ManyChat | https://manychat.com | M | Instagram/WhatsApp/Messenger automation.
+QuatroChat | https://quatrochat.com | M | AI chatbot and live chat for websites and online shops.
 
 ## Lead Generation, Prospecting & Outbound
 ### Data & Enrichment
